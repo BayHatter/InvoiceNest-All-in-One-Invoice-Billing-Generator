@@ -31,7 +31,7 @@ InvoiceNest is being made available for:
 Get InvoiceNest from your browser's official extension store:
 
 - **Chrome:** Coming Soon
-- **Firefox:** Coming Soon
+- **Firefox:** [Firefox Extension](https://addons.mozilla.org/en-GB/firefox/addon/invoicenest-invoice-billing/)
 - **Edge:** [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/invoicenest-%E2%80%93-invoice-b/ajfkaefbpdapnjafmhonhchpfgaohjaj)
 
 ## Screenshots
